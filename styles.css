@@ -198,8 +198,8 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--oxblood); o
 .section-dark label { color: #f3e9de; }
 .section-dark .button { background: var(--paper); color: var(--oxblood); border-color: var(--paper); }
 .section-dark .button:hover { background: var(--oxblood-tint); }
-.page-head { padding: clamp(3rem, 6vw, 5rem) 0 1rem; max-width: 44rem; }
-.page-head p { color: var(--soft); font-size: 1.15rem; margin-top: 1.2rem; }
+.page-head { padding: clamp(3rem, 6vw, 5rem) 0 1rem; }
+.page-head p { color: var(--soft); font-size: 1.15rem; margin-top: 1.2rem; max-width: 44rem; }
 
 /* Closing and footer */
 .closing { text-align: center; }
