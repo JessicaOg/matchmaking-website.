@@ -1,3 +1,5 @@
+document.documentElement.classList.add("js");
+
 // Where form submissions are sent.
 // Leave this empty until a form service is chosen (for example Formspree, Basin or Getform).
 // While it is empty, the forms send nothing and tell the visitor so.
@@ -68,3 +70,22 @@ document.querySelectorAll("form[data-site-form]").forEach((form) => {
     }
   });
 });
+
+
+// Fade sections in as they scroll into view.
+{
+  const items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("is-in"));
+  } else {
+    const revealer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-in");
+          revealer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    items.forEach((el) => revealer.observe(el));
+  }
+}
