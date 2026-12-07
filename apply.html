@@ -3,199 +3,513 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Apply to join | Well Met</title>
-  <meta name="description" content="Apply to join the Well Met network. Free and private for women.">
+  <title>Apply to Join | Well Met</title>
+  <meta name="description" content="Apply to join Well Met. A discreet, thoughtful multi-step application reviewed personally by Jessica.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%236e1f26'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23f8f2e9'%3EW%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Apply to Join | Well Met">
+  <meta property="og:description" content="A discreet, application-only matchmaking network in New York City, Los Angeles, Miami, and Houston.">
+  <meta property="og:image" content="images/jessica-nyc.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to application</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
+
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">Well Met</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="index.html#introductions">Introductions</a>
-        <a href="index.html#evenings">Monthly mixers</a>
-        <a href="index.html#story">Why I started</a>
-        <a class="nav-cta" href="index.html#men">For men</a>
+      <a class="brand" href="index.html">Well Met<span class="brand-dot" aria-hidden="true"></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#difference">The difference</a>
+        <a href="index.html#process">How it works</a>
+        <a href="index.html#founder">Meet the founder</a>
+        <a href="index.html#mixers">Monthly mixers</a>
+        <a class="nav-cta" href="index.html">Back to home</a>
       </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
 
-  <main>
-    <div class="wrap page-head">
-      <h1>Apply to join</h1>
-      <p>Thank you for your interest. Membership is free and private, and members are invited to my monthly mixers. Your answers are seen only by me, and you will hear from me only when someone fits what you describe here. You can leave at any time and I will delete your details.</p>
-    </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+    <a href="index.html">Home</a>
+    <a href="index.html#process">How it works</a>
+    <a href="index.html#founder">Meet the founder</a>
+    <a href="index.html#mixers">Monthly mixers</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
 
-    <div class="wrap section" style="padding-top: 1rem;">
-      <form data-site-form data-form-name="Women's application" data-min-age="21" enctype="multipart/form-data" novalidate>
+  <main id="main" class="apply-shell">
+    <div class="apply-wrap">
+      <header class="apply-header">
+        <p class="eyebrow">Private Application</p>
+        <h1>Tell me who you are, <em>unhurriedly</em>.</h1>
+        <p>Every response is kept strictly confidential and read personally by me. Your text answers autosave quietly in this browser so you can return anytime.</p>
+      </header>
 
-        <fieldset>
-          <legend>About you</legend>
-          <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
-          <div class="row">
-            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
-            <div class="field"><label for="phone">Mobile number</label><input type="tel" id="phone" name="phone" autocomplete="tel" required></div>
-          </div>
-          <div class="row">
-            <div class="field"><label for="dob">Date of birth <span class="hint">You must be 21 or older.</span></label><input type="date" id="dob" name="date_of_birth" autocomplete="bday" required></div>
-            <div class="field"><label for="location">City, state and country</label><input type="text" id="location" name="location" required></div>
-          </div>
-          <div class="row">
-            <div class="field">
-              <label for="travel">Would you travel for a date?</label>
-              <select id="travel" name="travel" required>
-                <option value="">Choose one</option>
-                <option>My city only</option>
-                <option>Within 2 hours</option>
-                <option>Anywhere in the US</option>
-                <option>Internationally</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="relocate">Would you relocate for the right person?</label>
-              <select id="relocate" name="relocate" required>
-                <option value="">Choose one</option>
-                <option>Yes</option>
-                <option>Possibly</option>
-                <option>No</option>
-              </select>
-            </div>
-          </div>
-          <div class="field"><label for="languages">Languages you speak</label><input type="text" id="languages" name="languages"></div>
-          <div class="field"><label for="social">Instagram or LinkedIn profile <span class="hint">Optional.</span></label><input type="text" id="social" name="social_profile"></div>
-          <div class="field"><label for="heard">How did you hear about us? <span class="hint">If someone referred you, who?</span></label><input type="text" id="heard" name="heard_from"></div>
-        </fieldset>
+      <div class="progress-card" id="wizard-progress">
+        <div class="progress-top">
+          <span id="step-label">Step I of VI · Your Path</span>
+          <span class="autosave-pill" id="autosave-status">Draft autosaved locally</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" id="progress-bar-role">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="step-tabs" aria-label="Application sections">
+          <button type="button" class="step-tab is-active" data-step-target="0">Path</button>
+          <button type="button" class="step-tab" data-step-target="1">Basics</button>
+          <button type="button" class="step-tab" data-step-target="2">Lifestyle</button>
+          <button type="button" class="step-tab" data-step-target="3">Vision</button>
+          <button type="button" class="step-tab" data-step-target="4">Photos</button>
+          <button type="button" class="step-tab" data-step-target="5">Review</button>
+        </div>
+      </div>
 
-        <fieldset>
-          <legend>Your life</legend>
-          <div class="row">
-            <div class="field"><label for="work">What do you do for work?</label><input type="text" id="work" name="work"></div>
-            <div class="field"><label for="education">Highest level of education</label><input type="text" id="education" name="education"></div>
-          </div>
-          <div class="row">
-            <div class="field">
-              <label for="history">Relationship history</label>
-              <select id="history" name="relationship_history" required>
-                <option value="">Choose one</option>
-                <option>Never married</option>
-                <option>Divorced</option>
-                <option>Widowed</option>
-                <option>Separated</option>
-              </select>
-            </div>
-            <div class="field"><label for="height">Height</label><input type="text" id="height" name="height"></div>
-          </div>
-          <div class="field"><label for="children">Do you have children? <span class="hint">If yes, their ages and whether they live with you.</span></label><input type="text" id="children" name="children"></div>
-          <div class="row">
-            <div class="field">
-              <label for="want-children">Do you want children, or more children?</label>
-              <select id="want-children" name="wants_children" required>
-                <option value="">Choose one</option>
-                <option>Yes</option>
-                <option>Open</option>
-                <option>No</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="faith-importance">How important is shared faith in a partner?</label>
-              <select id="faith-importance" name="faith_importance">
-                <option value="">Choose one</option>
-                <option>Essential</option>
-                <option>Nice to have</option>
-                <option>Not important</option>
-              </select>
-            </div>
-          </div>
-          <div class="field"><label for="faith">Faith or spiritual practice <span class="hint">Optional.</span></label><input type="text" id="faith" name="faith"></div>
-          <div class="row">
-            <div class="field">
-              <label for="smoke">Do you smoke?</label>
-              <select id="smoke" name="smoking"><option value="">Choose one</option><option>Never</option><option>Socially</option><option>Regularly</option></select>
-            </div>
-            <div class="field">
-              <label for="drink">Do you drink?</label>
-              <select id="drink" name="drinking"><option value="">Choose one</option><option>Never</option><option>Socially</option><option>Regularly</option></select>
-            </div>
-          </div>
-          <div class="field"><label for="weekend">Describe a typical weekend.</label><textarea id="weekend" name="typical_weekend"></textarea></div>
-          <div class="field"><label for="loves">Three things you love doing</label><input type="text" id="loves" name="three_loves"></div>
-        </fieldset>
+      <section class="wizard-card" id="wizard-card">
+        <form id="well-met-application" data-apply-wizard data-min-age="21" enctype="multipart/form-data" novalidate>
+          <p class="mobile-q-counter" id="mobile-q-counter" aria-live="polite"></p>
 
-        <fieldset>
-          <legend>What you are looking for</legend>
-          <div class="field">
-            <label for="goal">What kind of relationship do you want?</label>
-            <select id="goal" name="relationship_goal" required>
-              <option value="">Choose one</option>
-              <option>Marriage</option>
-              <option>Long-term partner</option>
-              <option>Open to seeing where it goes</option>
-            </select>
-          </div>
-          <div class="row">
-            <div class="field"><label for="age-range">Preferred age range for a partner</label><input type="text" id="age-range" name="partner_age_range" placeholder="For example, 38 to 50" required></div>
-            <div class="field"><label for="height-range">Minimum and maximum height <span class="hint">Only if it matters to you.</span></label><input type="text" id="height-range" name="partner_height_range"></div>
-          </div>
-          <div class="field"><label for="open-to">Are you open to someone who has children? Someone divorced?</label><input type="text" id="open-to" name="open_to_children_divorce"></div>
-          <div class="field"><label for="expectations">Which cultural, faith or family expectations matter in a partner?</label><textarea id="expectations" name="expectations"></textarea></div>
-          <div class="field"><label for="dealbreakers">Your dealbreakers <span class="hint">Up to five things you will not accept. I take these literally.</span></label><textarea id="dealbreakers" name="dealbreakers" required></textarea></div>
-          <div class="field"><label for="qualities">Three qualities that matter most to you in a partner</label><input type="text" id="qualities" name="three_qualities"></div>
-        </fieldset>
+          <!-- STEP 0: INTAKE PATH & IDENTITY -->
+          <div class="wizard-step is-active" data-step="0" data-title="Your Path">
+            <h2>Choose your path</h2>
+            <p class="step-intro">We welcome thoughtful applicants of every background, culture, and orientation. Select the intake path that fits you best.</p>
 
-        <fieldset>
-          <legend>So I get it right</legend>
-          <div class="field"><label for="wrong">What have matchmakers, apps or friends sent you that was wrong for you?</label><textarea id="wrong" name="what_was_wrong"></textarea></div>
-          <div class="field"><label for="best">Describe your best past relationship in two sentences. What made it work?</label><textarea id="best" name="best_relationship"></textarea></div>
-          <div class="field"><label for="friends">How do your closest friends describe you?</label><textarea id="friends" name="friends_describe"></textarea></div>
-          <div class="row">
-            <div class="field">
-              <label for="planner">Planner or spontaneous?</label>
-              <select id="planner" name="planner_or_spontaneous"><option value="">Choose one</option><option>Planner</option><option>Spontaneous</option><option>Somewhere in between</option></select>
+            <div class="q-item field">
+              <label id="path-group-label">Application path</label>
+              <span class="why-ask">Why we ask: Helps Jessica tailor your first video conversation and follow-up.</span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="path-group-label">
+                <label class="choice-card">
+                  <input type="radio" name="intake_path" value="women_membership" checked>
+                  <div class="choice-body">
+                    <strong>Women's Path</strong>
+                    <span>Apply for curated introductions and monthly salon mixers.</span>
+                  </div>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="intake_path" value="men_inquiry">
+                  <div class="choice-body">
+                    <strong>Men's Path</strong>
+                    <span>Apply for private search consideration and network membership.</span>
+                  </div>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="intake_path" value="inclusive_membership">
+                  <div class="choice-body">
+                    <strong>Inclusive / All Genders</strong>
+                    <span>A welcoming intake path tailored around who you hope to meet.</span>
+                  </div>
+                </label>
+              </div>
             </div>
-            <div class="field">
-              <label for="talker">Talker or listener?</label>
-              <select id="talker" name="talker_or_listener"><option value="">Choose one</option><option>Talker</option><option>Listener</option><option>Somewhere in between</option></select>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="gender-identity">How do you identify? <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+                <select id="gender-identity" name="gender_identity">
+                  <option value="">Prefer not to say / Skip</option>
+                  <option value="Woman">Woman</option>
+                  <option value="Man">Man</option>
+                  <option value="Non-binary">Non-binary</option>
+                  <option value="Self-describe">Prefer to self-describe</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="orientation">Who are you hoping to meet?</label>
+                <span class="why-ask">Why we ask: Ensures every introduction matches who you naturally connect with.</span>
+                <select id="orientation" name="seeking_orientation" required>
+                  <option value="">Choose one</option>
+                  <option value="Men">Men</option>
+                  <option value="Women">Women</option>
+                  <option value="Women and men">Women and men</option>
+                  <option value="All genders">All genders</option>
+                  <option value="Self-describe">Prefer to clarify in notes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="q-item field" id="self-describe-wrap" hidden>
+              <label for="gender-custom">Your own words (gender or orientation note)</label>
+              <input type="text" id="gender-custom" name="gender_orientation_note" placeholder="Share however you describe yourself">
             </div>
           </div>
-          <div class="field"><label for="else">Is there anything else I should know?</label><textarea id="else" name="anything_else"></textarea></div>
-        </fieldset>
 
-        <fieldset>
-          <legend>Photos</legend>
-          <p>Two recent photos. Only I will see them.</p>
-          <div class="field"><label for="photo-face">A photo of your face</label><input type="file" id="photo-face" name="photo_face" accept="image/*" required></div>
-          <div class="field"><label for="photo-full">A full-length photo</label><input type="file" id="photo-full" name="photo_full" accept="image/*" required></div>
-        </fieldset>
+          <!-- STEP 1: BASICS & GLOBAL LOCATION -->
+          <div class="wizard-step" data-step="1" data-title="The Essentials">
+            <h2>The essentials</h2>
+            <p class="step-intro">Where you live, how to reach you privately, and where your life takes you.</p>
 
-        <fieldset>
-          <legend>Optional</legend>
-          <div class="field"><label for="heritage">How do you describe your background or heritage? <span class="hint">This helps me keep the network diverse. It is never used to exclude anyone.</span></label><input type="text" id="heritage" name="heritage"></div>
-        </fieldset>
+            <div class="q-item row">
+              <div class="field">
+                <label for="full-name">Full name</label>
+                <input type="text" id="full-name" name="name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="dob">Date of birth</label>
+                <span class="why-ask">Why we ask: Membership is open to adults aged 21 and older.</span>
+                <input type="date" id="dob" name="date_of_birth" autocomplete="bday" required>
+              </div>
+            </div>
 
-        <fieldset>
-          <legend>Your agreement</legend>
-          <label class="check"><input type="checkbox" name="agree_age_single" required> <span>I am at least 21 and single, or my divorce is final.</span></label>
-          <label class="check"><input type="checkbox" name="agree_truth" required> <span>My answers are true, and I agree to an identity check before any introduction.</span></label>
-          <label class="check"><input type="checkbox" name="agree_privacy" required> <span>I agree that my details are stored privately for matchmaking and never shared with anyone, including other matchmakers, without my written consent.</span></label>
-          <label class="check"><input type="checkbox" name="agree_no_guarantee" required> <span>I understand that membership is free and that an introduction is not guaranteed.</span></label>
-        </fieldset>
+            <div class="q-item row">
+              <div class="field">
+                <label for="email">Private email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number</label>
+                <span class="why-ask">Why we ask: Used strictly to coordinate your video chat and confirmed dates.</span>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+              </div>
+            </div>
 
-        <button class="button" type="submit">Send my application</button>
-        <p class="form-status" role="status" hidden></p>
-      </form>
+            <div class="q-item row">
+              <div class="field">
+                <label for="city">Primary city</label>
+                <input type="text" id="city" name="city" autocomplete="address-level2" placeholder="e.g., New York, London, Miami" required>
+              </div>
+              <div class="field">
+                <label for="region">State, province, or region</label>
+                <input type="text" id="region" name="region" autocomplete="address-level1" placeholder="e.g., NY, CA, FL, TX">
+              </div>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="country">Country</label>
+                <span class="why-ask">Why we ask: We start in four US hubs and welcome international applicants as we expand.</span>
+                <input type="text" id="country" name="country" autocomplete="country-name" value="United States" required>
+              </div>
+              <div class="field">
+                <label for="relocate">Openness to travel or relocation</label>
+                <select id="relocate" name="relocation_openness" required>
+                  <option value="">Choose one</option>
+                  <option value="My city only">Prefer my current city</option>
+                  <option value="Regional travel">Open to regional travel</option>
+                  <option value="Multi-city US">Split time or open across US hubs</option>
+                  <option value="International">Open internationally for the right partner</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="social">Instagram or LinkedIn <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+                <input type="text" id="social" name="social_profile" placeholder="Profile link or handle">
+              </div>
+              <div class="field">
+                <label for="heard">How did you find Well Met? <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+                <input type="text" id="heard" name="heard_from" placeholder="If referred by a friend, share their name">
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: LIFESTYLE & VALUES -->
+          <div class="wizard-step" data-step="2" data-title="Life & Values">
+            <h2>Your life &amp; values</h2>
+            <p class="step-intro">The rhythm of your weeks, your family vision, and the roots that matter to you.</p>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="work">What do you do for work?</label>
+                <input type="text" id="work" name="work" required>
+              </div>
+              <div class="field">
+                <label for="education">Education or intellectual focus</label>
+                <input type="text" id="education" name="education">
+              </div>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="rel-status">Current relationship status</label>
+                <select id="rel-status" name="relationship_status" required>
+                  <option value="">Choose one</option>
+                  <option value="Single / Never married">Single / Never married</option>
+                  <option value="Divorced (finalized)">Divorced (finalized)</option>
+                  <option value="Widowed">Widowed</option>
+                  <option value="Legally separated">Legally separated</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="wants-children">Perspective on children</label>
+                <select id="wants-children" name="wants_children" required>
+                  <option value="">Choose one</option>
+                  <option value="Want children">Would love children</option>
+                  <option value="Open">Open depending on the partner</option>
+                  <option value="Have children, open to more">Have children, open to more</option>
+                  <option value="Have children, complete">Have children, family complete</option>
+                  <option value="Do not want children">Do not want children</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="faith">Faith or spiritual life <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+                <span class="why-ask">Why we ask: Helps us respect spiritual alignment when it is central to your home.</span>
+                <input type="text" id="faith" name="faith" placeholder="Tradition, practice, or secular">
+              </div>
+              <div class="field">
+                <label for="faith-importance">Importance of shared faith</label>
+                <select id="faith-importance" name="faith_importance">
+                  <option value="">Choose one</option>
+                  <option value="Essential">Essential</option>
+                  <option value="Meaningful">Meaningful, not strict</option>
+                  <option value="Not essential">Open across backgrounds</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="heritage">Cultural background or heritage <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+                <span class="why-ask">Why we ask: Helps keep Well Met richly diverse and honor cultural nuance—never used to exclude.</span>
+                <input type="text" id="heritage" name="heritage">
+              </div>
+              <div class="field">
+                <label for="languages">Languages spoken <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+                <input type="text" id="languages" name="languages">
+              </div>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="smoking">Smoking</label>
+                <select id="smoking" name="smoking">
+                  <option value="">Choose one</option>
+                  <option value="Never">Never</option>
+                  <option value="Socially">Rarely / Socially</option>
+                  <option value="Regularly">Regularly</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="drinking">Drinking</label>
+                <select id="drinking" name="drinking">
+                  <option value="">Choose one</option>
+                  <option value="Never">Never</option>
+                  <option value="Socially">Socially</option>
+                  <option value="Often">Often</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="q-item field">
+              <label for="weekend">How do you spend an ideal unhurried weekend?</label>
+              <textarea id="weekend" name="typical_weekend" required></textarea>
+            </div>
+          </div>
+
+          <!-- STEP 3: PARTNERSHIP VISION & PERSONALITY -->
+          <div class="wizard-step" data-step="3" data-title="Partnership Vision">
+            <h2>What you are looking for</h2>
+            <p class="step-intro">The questions below help Jessica read between the lines—beyond any checklist.</p>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="goal">Relationship intention</label>
+                <select id="goal" name="relationship_goal" required>
+                  <option value="">Choose one</option>
+                  <option value="Marriage">Marriage</option>
+                  <option value="Long-term life partnership">Long-term life partnership</option>
+                  <option value="Intentional dating toward commitment">Intentional dating toward commitment</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="age-range">Preferred partner age range</label>
+                <input type="text" id="age-range" name="partner_age_range" placeholder="For example, late thirties to late forties" required>
+              </div>
+            </div>
+
+            <div class="q-item field">
+              <label for="dealbreakers">Your true non-negotiables</label>
+              <span class="why-ask">Why we ask: Tell us only what genuinely matters. I take your boundaries literally.</span>
+              <textarea id="dealbreakers" name="dealbreakers" required></textarea>
+            </div>
+
+            <div class="q-item field">
+              <label for="missed-mark">What have apps, friends, or past matchmakers gotten wrong when setting you up?</label>
+              <span class="why-ask">Why we ask: Reveals what looks good on paper yet never works for you in person.</span>
+              <textarea id="missed-mark" name="what_missed_mark"></textarea>
+            </div>
+
+            <div class="q-item field">
+              <label for="best-relationship">Describe a relationship or connection where you felt most yourself. What made it work?</label>
+              <textarea id="best-relationship" name="best_relationship"></textarea>
+            </div>
+
+            <div class="q-item field">
+              <label for="friends-say">How would your closest friends describe your presence at a dinner table?</label>
+              <textarea id="friends-say" name="friends_describe" required></textarea>
+            </div>
+
+            <div class="q-item row">
+              <div class="field">
+                <label for="pace">Planner or spontaneous?</label>
+                <select id="pace" name="planner_or_spontaneous">
+                  <option value="">Choose one</option>
+                  <option value="Planner">Planner</option>
+                  <option value="Spontaneous">Spontaneous</option>
+                  <option value="Somewhere in between">Somewhere in between</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="conversation-style">Talker or listener?</label>
+                <select id="conversation-style" name="talker_or_listener">
+                  <option value="">Choose one</option>
+                  <option value="Talker">Talker</option>
+                  <option value="Listener">Listener</option>
+                  <option value="Balanced">Balanced</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="q-item field">
+              <label for="anything-else">Anything else Jessica should know? <span style="font-weight:400; color:var(--soft);">(Optional)</span></label>
+              <textarea id="anything-else" name="anything_else"></textarea>
+            </div>
+          </div>
+
+          <!-- STEP 4: PHOTOS (5 CURATED + 2 RAW IN-APP) -->
+          <div class="wizard-step" data-step="4" data-title="Photographs">
+            <h2>Recent photographs</h2>
+            <p class="step-intro">Your photos are seen solely by Jessica during review and never published or browsed.</p>
+
+            <div class="photo-guidance">
+              <strong>Upload guidance:</strong> Please share recent photographs taken within the past year—clear lighting, sunglasses off, and no heavy retouching. We ask for <strong>five</strong> everyday/editorial photos plus <strong>two raw, unfiltered frames</strong> captured in our camera flow.
+            </div>
+
+            <div class="q-item">
+              <p style="font-weight: 600; color: var(--espresso); margin-bottom: 0.75rem;">Five recent photos</p>
+              <div class="photo-grid">
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of portrait photo">
+                  <label for="photo-1">Portrait (Required)</label>
+                  <small>Clear face, natural light</small>
+                  <input type="file" id="photo-1" name="photo_1_portrait" accept="image/*" required>
+                </div>
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of full-length photo">
+                  <label for="photo-2">Full-length (Required)</label>
+                  <small>How you carry yourself</small>
+                  <input type="file" id="photo-2" name="photo_2_fulllength" accept="image/*" required>
+                </div>
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of candid photo">
+                  <label for="photo-3">Candid moment</label>
+                  <small>Laughing or in motion</small>
+                  <input type="file" id="photo-3" name="photo_3_candid" accept="image/*">
+                </div>
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of lifestyle photo">
+                  <label for="photo-4">In your element</label>
+                  <small>Travel, hobby, or dining</small>
+                  <input type="file" id="photo-4" name="photo_4_lifestyle" accept="image/*">
+                </div>
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of evening photo">
+                  <label for="photo-5">Evening attire</label>
+                  <small>Dressed for dinner out</small>
+                  <input type="file" id="photo-5" name="photo_5_evening" accept="image/*">
+                </div>
+              </div>
+            </div>
+
+            <div class="q-item">
+              <p style="font-weight: 600; color: var(--espresso); margin-bottom: 0.35rem;">Two raw, unfiltered camera-app photos</p>
+              <p class="why-ask" style="margin-bottom: 0.9rem;">Why we ask: Ensures the person across the dinner table always looks exactly like their portrait—lit naturally, never reshaped.</p>
+              <div class="photo-grid photo-grid--raw">
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of raw camera photo one">
+                  <label for="raw-1">Raw camera frame I</label>
+                  <small>Unedited daylight front-facing</small>
+                  <input type="file" id="raw-1" name="raw_camera_1" accept="image/*" capture="user">
+                </div>
+                <div class="photo-slot" data-photo-slot>
+                  <img class="photo-preview" alt="Preview of raw camera photo two">
+                  <label for="raw-2">Raw camera frame II</label>
+                  <small>Unedited three-quarter angle</small>
+                  <input type="file" id="raw-2" name="raw_camera_2" accept="image/*" capture="user">
+                </div>
+              </div>
+              <label class="check">
+                <input type="checkbox" name="raw_camera_later" id="raw-camera-later">
+                <span>Send me the private Well Met camera verification link to complete my two raw photos after submission.</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- STEP 5: CONSENT & SUBMIT -->
+          <div class="wizard-step" data-step="5" data-title="Consent & Send">
+            <h2>Discretion &amp; agreement</h2>
+            <p class="step-intro">Before sending, please confirm how we hold your private information and photographs.</p>
+
+            <div class="q-item">
+              <label class="check">
+                <input type="checkbox" name="consent_age_single" required>
+                <span>I confirm I am at least 21 years old and genuinely single or legally free to pursue a committed relationship.</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="consent_truth_vetting" required>
+                <span>My answers and photographs are accurate and recent, and I agree to a personal video conversation and identity verification before any introduction.</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="consent_data_privacy" required>
+                <span>I agree to Well Met storing my application details and photographs privately for matchmaking consideration in accordance with the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and <a href="terms.html" target="_blank" rel="noopener">Terms</a>.</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="consent_no_guarantee" required>
+                <span>I understand that Well Met is selective and by-application, and does not promise or guarantee a match or specific timeline.</span>
+              </label>
+            </div>
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+
+          <div class="wizard-nav" id="wizard-nav">
+            <button type="button" class="button button-quiet button-sm" id="btn-prev" hidden>Back</button>
+            <div class="wizard-nav-right">
+              <button type="button" class="button button-quiet button-sm" id="btn-clear-draft">Clear draft</button>
+              <button type="button" class="button" id="btn-next">Continue</button>
+              <button type="submit" class="button" id="btn-submit" hidden>Submit application</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- DEDICATED CONFIRMATION VIEW -->
+        <div class="confirm-panel" id="confirmation-view" hidden tabindex="-1">
+          <div class="arch-badge" aria-hidden="true">W</div>
+          <p class="eyebrow" style="justify-content: center;">Application Received</p>
+          <h2>We review every application <em>personally</em>.</h2>
+          <p id="confirm-message" style="max-width: 34rem; margin: 1rem auto 1.6rem; color: var(--soft);">
+            Thank you for trusting Well Met with your story. I read every application myself and will reach out privately by email if I would like to invite you for a video conversation.
+          </p>
+          <p class="hand" style="font-size: 1.9rem;">Warmly, Jessica</p>
+          <div style="margin-top: 2rem;">
+            <a class="button button-quiet" href="index.html">Return to Well Met</a>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>Well Met. Tech-enabled human connection.</p>
-      <p>Starting in New York, open to applications from anywhere in the United States.</p>
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--display); font-size: 1.25rem; color: var(--espresso);">Well Met</strong>
+        <span> · Tech-enabled human connection</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
     </div>
   </footer>
 
-  <script src="site.js"></script>
+  <script src="site.js" defer></script>
 </body>
 </html>

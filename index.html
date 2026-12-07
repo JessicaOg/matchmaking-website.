@@ -3,297 +3,475 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Well Met | Private matchmaking in New York City, serving professionals nationwide</title>
-  <meta name="description" content="Private, by-application matchmaking based in New York City. One carefully chosen introduction at a time, the whole date arranged for you, and monthly mixers for members.">
+  <title>Well Met | Private Matchmaking in New York City</title>
+  <meta name="description" content="Tech-enabled human connection. A private, founder-led matchmaking agency based in New York City, serving thoughtful professionals across New York, Los Angeles, Miami, and Houston.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%236e1f26'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23f8f2e9'%3EW%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Well Met | Private Matchmaking in New York City">
+  <meta property="og:description" content="Introduced, never swiped. A founder-led, by-application matchmaking practice offering personal introductions and intimate monthly mixers.">
+  <meta property="og:image" content="images/jessica-nyc.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Well Met | Private Matchmaking in New York City">
+  <meta name="twitter:description" content="Tech-enabled human connection. Private introductions and curated monthly mixers by application.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Well Met",
+    "description": "Private, founder-led matchmaking practice offering curated introductions and monthly mixers by application.",
+    "areaServed": ["New York City", "Los Angeles", "Miami", "Houston", "United States"],
+    "founder": {
+      "@type": "Person",
+      "name": "Jessica",
+      "jobTitle": "Founder and Matchmaker"
+    }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">Well Met</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="#introductions">Introductions</a>
-        <a href="#evenings">Monthly mixers</a>
-        <a href="#about">About Jessica</a>
-        <a class="nav-keep" href="apply.html">For women</a>
-        <a class="nav-cta" href="#men">Request a call</a>
+      <a class="brand" href="index.html">Well Met<span class="brand-dot" aria-hidden="true"></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#difference">The difference</a>
+        <a href="#process">How it works</a>
+        <a href="#founder">Meet the founder</a>
+        <a href="#mixers">Monthly mixers</a>
+        <a href="#cities">Cities</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta magnetic" href="apply.html">Apply to join</a>
       </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
 
-  <main>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+    <a href="#difference">The difference</a>
+    <a href="#process">How it works</a>
+    <a href="#founder">Meet the founder</a>
+    <a href="#mixers">Monthly mixers</a>
+    <a href="#cities">Cities</a>
+    <a href="#standards">Discretion</a>
+    <a href="#faq">FAQ</a>
+    <a class="button" href="apply.html">Apply to join</a>
+  </nav>
+
+  <main id="main">
+    <!-- 1. HERO -->
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <div>
-          <p class="kicker">Private matchmaking · New York City, serving professionals nationwide</p>
-          <h1>Introduced by someone whose <em>judgment</em> you trust.</h1>
-          <p class="hero-lede">You've built a full life and have no time for apps. I get to know you, choose one person I think you should meet, and arrange the whole evening. You just show up.</p>
+          <p class="eyebrow">Private Matchmaking · New York City</p>
+          <h1>
+            <span class="hero-line-wrap"><span class="hero-line">Introduced by</span></span>
+            <span class="hero-line-wrap"><span class="hero-line">someone whose</span></span>
+            <span class="hero-line-wrap"><span class="hero-line"><em>judgment</em> you trust.</span></span>
+          </h1>
+          <p class="hero-lede">Tech-enabled human connection for people who have built full lives and are done with swiping. We get to know you deeply, choose an introduction with intention, and arrange the evening so you simply show up.</p>
           <div class="hero-actions">
-            <a class="button" href="#men">Request a private introduction</a>
-            <a class="button button-quiet" href="apply.html">Women: apply to join</a>
+            <a class="button magnetic" href="apply.html">Apply to join</a>
+            <a class="button button-quiet" href="#founder">Meet the founder</a>
           </div>
-          <p class="hero-note">By application only. I take on a small number of private clients at a time, and every member is interviewed by me.</p>
+          <p class="hero-note">By invitation or application. Every member is interviewed personally on video, and introductions happen only when both people say yes.</p>
         </div>
-        <div>
-          <div class="invite" aria-label="An example of the note you receive before a date">
-            <div class="card">
-              <p class="card-label">Your introduction</p>
-              <p class="card-when">Thursday, 7:00 pm</p>
-              <p>A quiet bar in the West Village. The table is booked under my name.</p>
-              <p>You're meeting Daniel. You both grew up in big families, and you've both run the New York marathon.</p>
-              <p class="hand">Enjoy it. Jessica</p>
+
+        <div class="hero-stage">
+          <div class="arch-frame arch-frame--salon" data-parallax>
+            <div class="salon-motif">
+              <div class="salon-crest" aria-hidden="true">W</div>
+              <p class="salon-quote">“My introductions have a way of turning into weddings.”</p>
             </div>
-            <div class="envelope"><span>For you</span></div>
-            <div class="flap"></div>
-            <span class="seal" aria-hidden="true">W</span>
+            <p class="salon-slot-note">Editorial Archive · New York Salon</p>
           </div>
-          <p class="invite-caption">An example of the note you get before a date. First names only until you both want to continue.</p>
+          <aside class="invite-floating" aria-label="Sample introduction note">
+            <span class="invite-seal" aria-hidden="true">W</span>
+            <p class="invite-label">Private Introduction</p>
+            <p class="invite-when">Thursday evening · West Village</p>
+            <p>A quiet corner table is reserved under my name. You both share a love of late-night cinema, Sunday cooking, and unhurried conversation.</p>
+            <p class="hand">Enjoy the evening — Jessica</p>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="section section-tint" id="ways">
+    <!-- 2. THE PROBLEM WITH APPS & THE WELL MET DIFFERENCE -->
+    <section class="section section-tint" id="difference">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Two ways I introduce you</h2>
-          <p>Most members meet through a private introduction I arrange. Once a month, I also host a mixer where members can meet in person, with me in the room.</p>
+          <p class="eyebrow">The Well Met Difference</p>
+          <h2>Endless choice made dating feel <em>exhausting</em>.</h2>
+          <p>Apps reward quick impressions and leave accomplished people sorting through strangers who look right on paper yet feel wrong across a table. Well Met restores the quiet art of a real introduction.</p>
         </div>
-        <div class="paths">
-          <article class="path reveal">
-            <p class="path-for">For private clients</p>
-            <h3>A private introduction</h3>
-            <p>One person, chosen for a reason I can explain to you, and a date I arrange from start to finish.</p>
-            <ul>
-              <li>A first conversation on video</li>
-              <li>Introductions only when you both say yes</li>
-              <li>The venue chosen and booked for you</li>
-              <li>A debrief after every date</li>
-            </ul>
-            <a class="button" href="#introductions">How an introduction works</a>
-          </article>
-          <article class="path path-evening reveal">
-            <p class="path-for">For members</p>
-            <h3>A monthly mixer</h3>
-            <p>A relaxed monthly mixer for members I've already interviewed, organized and hosted by me.</p>
-            <ul>
-              <li>Members only, by invitation</li>
-              <li>A small, balanced guest list</li>
-              <li>I'm there all evening and make introductions</li>
-              <li>No pressure and no name tags</li>
-            </ul>
-            <a class="button" href="#evenings">How the mixers work</a>
-          </article>
+
+        <div class="pillars-layout">
+          <div class="pillars">
+            <article class="pillar reveal">
+              <span class="pillar-num" aria-hidden="true">I.</span>
+              <div>
+                <h3>Human judgment, thoughtfully supported</h3>
+                <p>Our private matching database tracks every boundary, preference, and complementary trait so nothing is forgotten—while a real person makes every single decision.</p>
+              </div>
+            </article>
+            <article class="pillar reveal">
+              <span class="pillar-num" aria-hidden="true">II.</span>
+              <div>
+                <h3>Zero browsing, zero endless options</h3>
+                <p>No one swipes through your life or circulates your photos. You are introduced to one person at a time, chosen for a reason we can explain clearly to you both.</p>
+              </div>
+            </article>
+            <article class="pillar reveal">
+              <span class="pillar-num" aria-hidden="true">III.</span>
+              <div>
+                <h3>Everything arranged for your evening</h3>
+                <p>Once you both agree to meet, we select an atmospheric venue, handle the reservation, and debrief afterward so each introduction becomes even sharper.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="drift-stage reveal" data-drift-stage>
+            <div class="drift-cards">
+              <div class="drift-card drift-card--left">
+                <span class="drift-monogram" aria-hidden="true">A</span>
+                <strong>Curated Member</strong>
+                <span>Shared values &amp; pace</span>
+              </div>
+              <div class="drift-center-mark" aria-hidden="true">&amp;</div>
+              <div class="drift-card drift-card--right">
+                <span class="drift-monogram" aria-hidden="true">B</span>
+                <strong>Private Search</strong>
+                <span>Aligned vision &amp; warmth</span>
+              </div>
+            </div>
+            <p class="drift-caption">Introduced, not swiped.</p>
+            <p class="drift-sub">Two thoughtful lives brought to the same quiet table—never left to chance.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="introductions">
+    <!-- 3. HOW IT WORKS -->
+    <section class="section" id="process">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>What happens when you reach out</h2>
-          <p>Men engage me for a private search. Women join the network free. Nobody browses profiles, and nobody browses yours.</p>
-          <span class="hand margin-note">If nobody fits yet, I don't send anybody.</span>
+          <p class="eyebrow">How It Works</p>
+          <h2>Four quiet steps to your <em>first evening</em>.</h2>
+          <p>Thoughtful matchmaking never rushes the room. Every step is designed to honor your time, your privacy, and your standards.</p>
         </div>
-        <ol class="steps">
-          <li class="reveal"><h3>Get in touch</h3><p>Men request a first call. Women complete an application that takes about eight minutes.</p></li>
-          <li class="reveal"><h3>We talk on video</h3><p>A real conversation, so I hear what you want in your own words.</p></li>
-          <li class="reveal"><h3>I look for someone who fits</h3><p>I search for a person who meets what you asked for, and whose limits you meet too.</p></li>
-          <li class="reveal"><h3>You both say yes</h3><p>I describe the person and tell you why I chose them. Either of you can decline without giving a reason.</p></li>
-          <li class="reveal"><h3>I arrange the date</h3><p>I pick the place, book it, and send you both a short note. First dates are drinks or coffee.</p></li>
-          <li class="reveal"><h3>We talk afterwards</h3><p>I call each of you the next day. What you tell me shapes the next introduction.</p></li>
+
+        <ol class="steps-four">
+          <li class="reveal">
+            <h3>Apply</h3>
+            <p>Share who you are, how you live, and what lasting partnership means to you through a discreet, unhurried application.</p>
+          </li>
+          <li class="reveal">
+            <h3>Video conversation</h3>
+            <p>We meet face to face on video so I can hear your voice, read between the lines, and verify every member personally.</p>
+          </li>
+          <li class="reveal">
+            <h3>Thoughtful introduction</h3>
+            <p>When someone aligns with your values and boundaries, I explain why I chose them. An introduction moves forward only when you both say yes.</p>
+          </li>
+          <li class="reveal">
+            <h3>You just show up</h3>
+            <p>I choose the setting, reserve the table, and check in with each of you afterward—letting each conversation inform what comes next.</p>
+          </li>
         </ol>
+
+        <div class="margin-draw reveal" data-svg-draw>
+          <svg class="signature-svg" viewBox="0 0 180 56" aria-hidden="true">
+            <path class="signature-path" d="M10 38 C 22 10, 32 10, 28 40 C 38 18, 48 16, 46 38 C 56 26, 66 24, 68 35 C 74 42, 86 20, 96 28 C 102 33, 94 42, 108 34 C 122 26, 134 24, 146 32 C 154 37, 162 28, 172 26" />
+          </svg>
+          <div>
+            <p class="hand" style="margin: 0; font-size: 1.45rem;">If nobody fits yet, I don't send anybody.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section-dark" id="evenings">
+    <!-- 4. MEET THE FOUNDER -->
+    <section class="section section-tint" id="founder">
+      <div class="wrap about-grid">
+        <figure class="portrait-wrap reveal">
+          <div class="portrait-arch" data-parallax>
+            <img src="images/jessica-nyc.jpg" alt="Jessica, founder of Well Met, in New York City at sunset" width="900" height="1585" loading="lazy">
+          </div>
+          <figcaption class="portrait-caption">Jessica · Founder &amp; Matchmaker, New York City</figcaption>
+        </figure>
+
+        <div class="reveal">
+          <p class="eyebrow">Meet the Founder</p>
+          <h2>Attentive listening paired with <em>honest judgment</em>.</h2>
+          <div class="founder-prose" style="margin-top: 1.5rem;">
+            <p>I have made my home in New York, and I know what dating looks like when your work takes most of your week, your standards are high, and very few people seem to fit the life you have built. I lived inside that world before I met my husband, so I understand the quiet pressures and tradeoffs that shape how accomplished people date.</p>
+            <p>Long before Well Met existed, I was the friend people came to when they wanted a real introduction—and the person they sent their closest friends to next. People kept returning and trusting me with the people they care about because my introductions worked; several of the couples I brought together are now married.</p>
+            <p>I also know this industry from the other side. Before I met my husband, matchmakers used to call me for their clients, yet rarely listened to what I actually wanted. Today I am happily married, and I never forgot how dismissive it felt to be treated like a name on a list. At Well Met, I listen to every member with the exact same care and rigor I bring to private clients, because an introduction only matters when it feels right to both sides.</p>
+            <p>My professional background shaped how I work. Leading complex, high-stakes projects in data and governance trained me to inspect details, detect patterns beneath the surface, and solve problems with patience and precision. In matchmaking, that discipline lets me listen closely, read between the lines, and notice what people leave out. When an introduction misses the mark, I uncover exactly why—so the next match is sharper.</p>
+            <p>My husband and I come from completely different worlds, which taught me early on that lasting compatibility rarely mirrors an on-paper checklist. I started Well Met to bring thoughtful people together with discretion, honesty, and genuine attention.</p>
+          </div>
+
+          <div class="founder-signoff">
+            <div>
+              <p class="hand" style="font-size: 2.2rem; margin: 0;">Jessica</p>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--soft);">“I became the matchmaker I always wished had called me.”</p>
+            </div>
+            <a class="button button-quiet button-sm" href="apply.html">Begin your application</a>
+          </div>
+
+          <details class="founder-letter-details">
+            <summary>Read my note on why I started Well Met</summary>
+            <div class="founder-letter-body founder-prose">
+              <p>Long before Well Met had a name, I was the friend people came to when they were ready to meet someone real. It started quietly within my own circle: someone trusted me with what they truly wanted, I made an introduction, and people kept coming back—and sending their closest friends—because those introductions worked. Several have since become marriages.</p>
+              <p>Along the way, I saw matchmaking from the other side. Before I met my husband, agencies used to approach me for their clients and circulate my name without ever truly listening to what I had told them. I felt like a product on a shelf, not a person—and I knew firsthand how broken that experience feels.</p>
+              <p>My career leading complex, high-stakes data and governance projects taught me how to spot subtle patterns, inspect every detail, and solve hard problems thoughtfully. Matchmaking, at its best, calls for that same rigor paired with genuine warmth: reading between the lines, hearing what people leave unsaid, and refusing to waste anyone's evening on a convenient guess.</p>
+              <p style="margin-bottom: 0;">Today I am happily married, and my husband and I come from completely different worlds—proof to me that real partnership rarely looks predictable on paper. I started Well Met to build what I wished had existed: a discreet, attentive way for thoughtful people to find each other.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MONTHLY MIXERS (CANDLELIT SALON) -->
+    <section class="section section-salon" id="mixers">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Monthly mixers</h2>
-          <p>Once a month I organize a mixer for members. It's a chance to meet people the way you would at a friend's party, except that I've met every guest and I know why each of you is there.</p>
+          <p class="eyebrow">Monthly Mixers</p>
+          <h2>Evenings that feel like a friend's <em>candlelit</em> dinner party.</h2>
+          <p>Alongside private introductions, I personally host intimate monthly mixers for vetted members—curated rooms with warm conversation, no name tags, and no awkwardness.</p>
         </div>
-        <div class="evening">
-          <div class="place-card reveal">
-            <p class="card-label">You're invited</p>
-            <h3>The monthly mixer</h3>
-            <p>Drinks, good conversation, and a guest list I've chosen with care. I'll be there all evening and will introduce you to people I think you should meet.</p>
-            <p>Details and the address are sent to members with each invitation.</p>
-            <p class="hand">Hope to see you there. Jessica</p>
-          </div>
-          <ol class="steps">
-            <li class="reveal"><h3>Become a member</h3><p>Apply and have your video conversation with me. The mixers are open only to people I've met.</p></li>
-            <li class="reveal"><h3>Your invitation arrives</h3><p>Members receive a personal invitation by email or text ahead of each mixer.</p></li>
-            <li class="reveal"><h3>Reply to hold your place</h3><p>Guest lists are kept small and balanced, so places are confirmed in the order people reply.</p></li>
-            <li class="reveal"><h3>Take it from there</h3><p>If you'd like to see someone again, tell me. I can arrange a proper date from there.</p></li>
+
+        <div class="salon-grid">
+          <article class="salon-card reveal" data-parallax>
+            <p class="invite-label">By Personal Invitation</p>
+            <h3>The Salon Evening</h3>
+            <p>Good wine, softly lit conversation, and a small, thoughtfully balanced guest list where every single person in the room has already met me on video.</p>
+            <p>I stay throughout the evening to make natural, effortless introductions in person.</p>
+            <p class="hand">Save your place — Jessica</p>
+          </article>
+
+          <ol class="salon-points">
+            <li class="reveal">
+              <h3>Members only</h3>
+              <p>Every guest has completed our application and personal video conversation before receiving an invitation.</p>
+            </li>
+            <li class="reveal">
+              <h3>Balanced guest lists</h3>
+              <p>Rooms stay intentionally intimate so conversation flows easily and introductions feel organic.</p>
+            </li>
+            <li class="reveal">
+              <h3>Hosted in person</h3>
+              <p>You never walk in alone to guess who belongs. I am there welcoming guests and connecting people throughout the night.</p>
+            </li>
+            <li class="reveal">
+              <h3>Follow-up arranged</h3>
+              <p>If someone catches your attention over the evening, let me know the next day and I take it from there.</p>
+            </li>
           </ol>
         </div>
       </div>
     </section>
 
-    <section class="section" id="who">
+    <!-- 6. CITIES -->
+    <section class="section" id="cities">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Who this is for</h2>
-          <p>Single people who want a serious relationship, with marriage and family in mind. I review every application personally.</p>
+          <p class="eyebrow">Where We Meet</p>
+          <h2>Rooted in New York City, connected <em>across hubs</em>.</h2>
+          <p>Our flagship community lives in New York, with active member hubs in Los Angeles, Miami, and Houston—and an architecture ready to welcome international members as we expand.</p>
         </div>
-        <div class="duo">
-          <div class="reveal">
-            <h3>For men</h3>
-            <ul>
-              <li>You're looking for a wife or a serious partner.</li>
-              <li>You're established, and too busy for apps.</li>
-              <li>You're ready for marriage and family.</li>
-              <li>You're respectful, and your intentions are serious.</li>
-            </ul>
+
+        <div class="cities-grid reveal">
+          <div class="city-item">
+            <span class="city-tag">Home Base</span>
+            <span class="city-name">New York City</span>
+            <p class="city-desc">Private introductions and intimate monthly salon evenings across Manhattan and Brooklyn.</p>
           </div>
-          <div class="reveal">
-            <h3>For women</h3>
-            <ul>
-              <li>You join the network for free.</li>
-              <li>You meet verified men with serious intentions.</li>
-              <li>You're looking for a long-term relationship.</li>
-              <li>You approve every introduction before it happens.</li>
-            </ul>
+          <div class="city-item">
+            <span class="city-tag">Hub City</span>
+            <span class="city-name">Los Angeles</span>
+            <p class="city-desc">Welcoming founding applications across creative, business, and philanthropic circles.</p>
+          </div>
+          <div class="city-item">
+            <span class="city-tag">Hub City</span>
+            <span class="city-name">Miami</span>
+            <p class="city-desc">Connecting culturally rich, internationally minded professionals year-round.</p>
+          </div>
+          <div class="city-item">
+            <span class="city-tag">Hub City</span>
+            <span class="city-name">Houston</span>
+            <p class="city-desc">Serving thoughtful leaders across medicine, energy, law, and the arts.</p>
           </div>
         </div>
+
+        <p class="reveal" style="margin-top: 1.6rem; color: var(--soft); max-width: 44rem;">Split your time between cities or travel often for work? Tell us in your application—we search across hubs and welcome international openness.</p>
       </div>
     </section>
 
-    <section class="section section-tint" id="about">
-      <div class="wrap about">
-        <div class="reveal">
-          <h2>Meet Jessica</h2>
-          <div class="about-body" style="margin-top: 1.6rem;">
-            <p>I know what dating looks like when your career takes most of your week, your standards are high, and very few people seem to fit the life you've built. I spent years in that world myself before I met my husband, so I understand the pressures and tradeoffs that shape dating for ambitious people.</p>
-            <p>I've been introducing people in my own circles for years. More than 20 introductions later, three of those couples are married, and counting. What started as something I did for friends became a real passion.</p>
-            <p>I also know this industry from the other side. Matchmakers used to approach me for their clients and rarely listened to what I wanted. That is why I listen to women as closely as I listen to men, and why I understand what each side needs to hear.</p>
-            <p>My day job made me very good at this. I'm a senior project manager in data quality and governance at Fortune 500 financial companies, leading high-stakes regulatory programs across Latin America where one missed detail can cost millions. That is the eye I bring to your search. I read between the lines, I see the patterns most people miss, and I solve problems for a living. If an introduction isn't right, I find out exactly why, and the next one is better.</p>
-            <p>I started Well Met because nothing makes me happier than helping two people find each other.</p>
-          </div>
-          <p class="signature">Jessica</p>
-          <p class="role">Founder and matchmaker, Well Met</p>
-          <p><a href="#story">Read why I started</a></p>
-        </div>
-        <figure class="portrait reveal">
-          <img src="images/jessica-nyc.jpg" alt="Jessica, founder of Well Met, on a New York rooftop at sunset" width="900" height="1585">
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" id="promises">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>What you can count on</h2>
-          <p>Large matchmaking firms can feel like a sales process. Here you work with me from the first call to the last debrief.</p>
-        </div>
-        <div class="promises">
-          <div class="reveal"><h3>Your limits are respected</h3><p>If you tell me something is a dealbreaker, you will not be introduced to someone who breaks it. That goes for women and for men.</p></div>
-          <div class="reveal"><h3>One introduction at a time</h3><p>No swiping and no endless options. One person, chosen for a reason I can explain to you.</p></div>
-          <div class="reveal"><h3>Everyone has been interviewed</h3><p>I meet every person on video before they join. Every man's identity and background are checked before a woman hears his name.</p></div>
-          <div class="reveal"><h3>Discretion</h3><p>No public profiles, and I never pass your name to another matchmaker. You can leave at any time and I will delete what I hold.</p></div>
-          <div class="reveal"><h3>A network that looks like the world</h3><p>Many matchmaking services serve a narrow slice of people. This one is built for every background from the start.</p></div>
-          <div class="reveal"><h3>Tech-enabled human connection</h3><p>A private matching system keeps track of what everyone asked for, so nothing gets missed. A person makes every decision.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="app">
-      <div class="wrap app">
-        <div class="reveal">
-          <div class="phone" aria-hidden="true">
-            <div class="phone-photo"><span>Verified</span></div>
-            <div class="phone-line"></div>
-            <div class="phone-line short"></div>
-          </div>
-          <p class="hand phone-caption">Lit and graded, never reshaped.</p>
-        </div>
+    <!-- 7. DISCRETION & STANDARDS -->
+    <section class="section section-tint" id="standards">
+      <div class="wrap standards-grid">
         <div>
-          <div class="section-head reveal" style="margin-bottom: 1.6rem;">
-            <h2>The Well Met app</h2>
-            <p>I'm building an app so the person you meet always looks like the person in the photo. Until it launches, I handle everything personally.</p>
+          <div class="section-head reveal" style="margin-bottom: 2rem;">
+            <p class="eyebrow">Discretion &amp; Standards</p>
+            <h2>Built for privacy, diversity, and <em>real-life honesty</em>.</h2>
+            <p>Great matchmaking demands strict confidentiality and complete respect for every person's boundaries.</p>
           </div>
-          <ul class="features reveal">
-            <li><strong>Your application and video conversation with me</strong><span class="status status-now">Available now</span><p>Apply on this site, then we talk on video.</p></li>
-            <li><strong>Your profile in one place</strong><span class="status status-planned">In development</span><p>Your questionnaire, dealbreakers and photos, all in the app.</p></li>
-            <li><strong>Photos taken in the app</strong><span class="status status-planned">In development</span><p>Verified photos come from the in-app camera, with a quick check that a real person is in front of it.</p></li>
-            <li><strong>Honest edits only</strong><span class="status status-planned">In development</span><p>Light, color and cropping, yes. Reshaping, filters or AI enhancement, no.</p></li>
-            <li><strong>A verified mark</strong><span class="status status-planned">In development</span><p>Each approved photo shows a mark and its date, and photos are retaken every year.</p></li>
-          </ul>
+
+          <div class="standards-list">
+            <div class="standard-item reveal">
+              <h3>Private by design</h3>
+              <p>There is no public directory, and your name or photographs are never shared with another agency without your explicit consent.</p>
+            </div>
+            <div class="standard-item reveal">
+              <h3>Every member is vetted</h3>
+              <p>I interview every applicant personally on video and verify identity before any introduction is proposed.</p>
+            </div>
+            <div class="standard-item reveal">
+              <h3>Unfiltered authenticity</h3>
+              <p>Every applicant includes unretouched photos from our camera flow so the person across the table always looks like their portrait.</p>
+            </div>
+            <div class="standard-item reveal">
+              <h3>Genuinely inclusive</h3>
+              <p>Thoughtful professionals of all backgrounds, cultures, and orientations belong here—never sorted out by narrow stereotypes.</p>
+            </div>
+          </div>
         </div>
+
+        <aside class="oval-aperture reveal" aria-label="Well Met photo verification standard">
+          <div class="oval-frame">
+            <span class="verified-pill">Verified · Unretouched</span>
+            <p class="salon-slot-note" style="color: #2f2019; margin: 0;">Camera Verification</p>
+          </div>
+          <p class="hand" style="margin-top: 0.9rem; font-size: 1.5rem;">Lit and graded, never reshaped.</p>
+        </aside>
       </div>
     </section>
 
-    <section class="section" id="locations">
+    <!-- 8. MEMBERSHIP INQUIRY -->
+    <section class="section section-oxblood" id="membership">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Based in New York City, working with professionals nationwide</h2>
-          <p>I'm building the network in four cities first. Every first conversation is on video, so you can apply from anywhere in the United States.</p>
+          <p class="eyebrow">Membership Inquiry</p>
+          <h2>Application-only, welcoming <em>founding members</em>.</h2>
+          <p>Every conversation begins with the same personal attention. Choose the path that reflects how you wish to join Well Met.</p>
         </div>
-        <ul class="cities reveal">
-          <li><span class="city">New York City</span><span class="city-note">Home base</span></li>
-          <li><span class="city">Los Angeles</span><span class="city-note">Applications open</span></li>
-          <li><span class="city">Miami</span><span class="city-note">Applications open</span></li>
-          <li><span class="city">Houston</span><span class="city-note">Applications open</span></li>
-        </ul>
-        <p class="section-head" style="margin: 1.6rem 0 0; color: var(--soft);">If you travel often or split your time between cities, tell me. I search across all four, so an introduction can happen wherever you are that month.</p>
+
+        <div class="paths-grid">
+          <article class="path-card reveal">
+            <p class="eyebrow" style="margin-bottom: 0.5rem;">Bespoke Search</p>
+            <h3>Private Client Inquiry</h3>
+            <p>For accomplished individuals seeking a dedicated, discreet search tailored around their life, values, and schedule.</p>
+            <ul>
+              <li>Direct one-on-one consultation with Jessica</li>
+              <li>Targeted searching across our network and beyond</li>
+              <li>Mutual approval before any details are shared</li>
+              <li>Full evening coordination and post-date debriefs</li>
+            </ul>
+            <a class="button magnetic" href="apply.html?path=private">Begin private inquiry</a>
+          </article>
+
+          <article class="path-card reveal">
+            <p class="eyebrow" style="margin-bottom: 0.5rem;">Curated Community</p>
+            <h3>Network Membership</h3>
+            <p>For warm, thoughtful singles who want to be considered for tailored introductions and invited to intimate monthly mixers.</p>
+            <ul>
+              <li>Private profile seen solely by Jessica</li>
+              <li>Personal video conversation before activation</li>
+              <li>Invitations to curated monthly salon mixers</li>
+              <li>Your boundaries honored equally on every match</li>
+            </ul>
+            <a class="button button-quiet magnetic" href="apply.html?path=member">Apply for membership</a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section section-tint" id="story">
-      <div class="wrap">
-        <div class="letter reveal">
-          <h2>Why I started this</h2>
-          <p>I've always been the friend who sets people up. It started with my own circle. More than 20 introductions later, three of those couples are married, and counting. I'm a good listener, I care about how people feel, and I love the moment two people click.</p>
-          <p>Before I got married, matchmakers used to reach out to me all the time for their clients. They'd pass my name around, and there was always someone they wanted me to meet, but it was never anyone close to what I'd told them I was looking for. I felt like a product on a shelf, not a person.</p>
-          <p>I kept thinking I could do this better, and that I could help far more people than my own circle. Today I'm happily married, and I want other people to have what I have. So now I do this full time, and I listen to the women as closely as the men.</p>
-          <p class="signature">Jessica</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-dark" id="men">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>A private search starts with a conversation</h2>
-          <p>For men who are serious about meeting someone and too busy for apps. Private searches open in early 2027. Leave your details and I'll be in touch about a first call.</p>
-        </div>
-        <form data-site-form data-form-name="Men's enquiry" novalidate>
-          <div class="row">
-            <div class="field"><label for="m-name">Full name</label><input type="text" id="m-name" name="name" autocomplete="name" required></div>
-            <div class="field"><label for="m-email">Email</label><input type="email" id="m-email" name="email" autocomplete="email" required></div>
-          </div>
-          <div class="row">
-            <div class="field"><label for="m-city">City</label><input type="text" id="m-city" name="city" autocomplete="address-level2" required></div>
-            <div class="field"><label for="m-age">Age</label><input type="number" id="m-age" name="age" min="21" max="99" inputmode="numeric" required></div>
-          </div>
-          <div class="field"><label for="m-want">What are you looking for?</label><textarea id="m-want" name="looking_for"></textarea></div>
-          <label class="check"><input type="checkbox" name="consent" required> <span>I agree that my details are stored privately so Well Met can contact me.</span></label>
-          <button class="button" type="submit">Request a first call</button>
-          <p class="form-status" role="status" hidden></p>
-        </form>
-      </div>
-    </section>
-
-    <section class="section closing">
+    <!-- 9. FAQ & FINAL CTA -->
+    <section class="section" id="faq">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Women: join the network</h2>
-          <p>Founding members are joining now. It's free, it's private, and there is no obligation to meet anyone. Members are also invited to my monthly mixers.</p>
+          <p class="eyebrow">Frequently Asked</p>
+          <h2>Quiet answers before you <em>apply</em>.</h2>
         </div>
-        <div class="hero-actions"><a class="button" href="apply.html">Apply to join</a></div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Who is Well Met designed for?</summary>
+            <div class="faq-answer">Well Met serves established, emotionally ready professionals across all backgrounds, cultures, and orientations who are looking for a genuine, lasting relationship rather than another dating app.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How selective is membership?</summary>
+            <div class="faq-answer">We review every application personally and hold a video conversation with each prospective member before extending an invitation. We grow slowly and thoughtfully rather than chasing volume.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Is my information kept strictly private?</summary>
+            <div class="faq-answer">Yes. There is no public browsing, no searchable directory, and no sharing of your profile or photographs with third-party matchmakers. You may pause or ask us to delete your profile at any time.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Why do you ask for unedited photos from your camera flow?</summary>
+            <div class="faq-answer">One of the greatest frustrations in modern dating is meeting someone who barely resembles their profile. Requiring fresh, unretouched photographs builds instant trust before you ever sit down together.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What if I live outside your four hub cities or travel internationally?</summary>
+            <div class="faq-answer">You are still welcome to apply. Every first conversation takes place on video, and our forms already support international cities and cross-hub openness as Well Met grows.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you guarantee an introduction within a set timeframe?</summary>
+            <div class="faq-answer">Never. Meaningful chemistry cannot be forced on a calendar. If no one genuinely aligns with what you are looking for yet, we wait until the right introduction appears—and we never waste your evening.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-band">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" style="justify-content: center;">Begin With Intention</p>
+          <h2>Your next favorite evening starts with a <em>conversation</em>.</h2>
+          <p>We review every application personally. Tell us who you are and what you are ready to build.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button magnetic" href="apply.html">Apply to join</a>
+          <a class="button button-quiet" href="#founder">Meet Jessica</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>Well Met. Tech-enabled human connection.</p>
-      <p>New York City, Los Angeles, Miami and Houston. Applications welcome from anywhere in the United States.</p>
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--display); font-size: 1.25rem; color: var(--espresso);">Well Met</strong>
+        <span> · Tech-enabled human connection · New York City, Los Angeles, Miami &amp; Houston</span>
+      </div>
+      <div class="footer-links">
+        <a href="apply.html">Apply</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
     </div>
   </footer>
 
-  <script src="site.js"></script>
+  <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie notice" hidden>
+    <p>Well Met uses minimal browser storage solely to autosave your application draft and remember site preferences. See our <a href="privacy.html">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="button button-ivory button-sm" type="button" data-cookie-accept>Understood</button>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="site.js" defer></script>
 </body>
 </html>
